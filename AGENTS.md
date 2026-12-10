@@ -14,13 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The motion parts `motion-gate` (head: sets `data-8b-live` on `<html>` only with scroll-driven animation support and no reduced motion), `motion-kit` and `motion`, and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
-- Selectors the scripts use:
-  - `section-script:navigation`: `.nav__toggle` `.nav__menu` `.nav__close`
-  - `section-script:contact`: `.ct__form` `.ct__status` `data-sent-text` `data-error-text`
-  - `scene-script:buildings`: `.bl__pin` `.bl__track` `.bl__item` `.bl__shift` `.bl__img`
-  - `scene-script:scan`: `.sc__frame` `.sc__line` `.sc__steps` `.sc__step` `.sc__tick`
-  - `scene-script:floors`: `.fl__frame` `.fl__list` `.fl__slice` `.fl__floor`
+- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - `style="--len:N"` = characters in that display line, spaces included: `Midblock` is 8.
 - The smeared slabs in the opening and contact are one street photo stretched sideways with CSS: to change it, replace the same URL in all eight opening layers and both contact slabs. The floors section uses one photo for all seven slices, the scan section one photo twice.
 - Project card widths and heights come from the inline style="--plot: N; --h: N" on each building: --plot is the plot width in metres, used as a relative width.
@@ -32,7 +26,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 ## Replace
 - `data-8b-placeholder` (og-image, favicon, form, phone, email): real value in, attribute out; no value, remove the row (no image: drop `og:image`, set `twitter:card` to `summary`).
 - Bring us a plot (nav, first screen, footer) and Add a plot (register): now #contact; owner's target: your booking or enquiry URL, or leave them on the form.
-- The form in `#contact` (fields `name`, `email`, `plot`, `width`, `role`, `message`) sends nothing; `section-script:contact` handles its submit in the page (read it before you connect a service). Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it and the script.
+- The form in `#contact` (fields `name`, `email`, `plot`, `width`, `role`, `message`) sends nothing. Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it.
 - The name Midblock (any letter case); the favicon letter and colours in `<link rel="icon">`.
 - Photos (14, Unsplash: opening 1, contact 1, buildings 5, scan 1, neighbours 1, floors 1, studio 5): `src`, no `srcset`/`sizes`, `width`/`height` to the ratio, `alt`, CREDITS.md.
 - `<title>`, meta description, og tags.
