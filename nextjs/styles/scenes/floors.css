@@ -1,0 +1,4 @@
+/* scene:floors: from the HTML version's <style data-8b-part="scene:floors"> block */
+@layer template.scenes {
+[data-8b-live] #floors .fl__slice { will-change: translate; }
+}

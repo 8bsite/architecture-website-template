@@ -1,0 +1,21 @@
+/* tokens: from the HTML version's <style data-8b-part="tokens"> block */
+@layer template.tokens {
+:root {
+  --color-1: #d9e4f0;
+  --color-2: #1a2430;
+  --color-3: #f3eeed;
+  --color-4: #b9471f;
+  --color-5: #e7a36a;
+  --color-6: #3f6964;
+  --color-7: #26419b;
+  --color-8: #d22630;
+  --color-9: #ffffff;
+  --color-10: #475463;
+  --color-11: #a9c1dd;
+  --color-12: #e6dad8;
+  --font-1: "Mozilla Headline", "Mozilla Headline Fallback", "Arial Narrow", Arial, sans-serif;
+  --font-2: "Mozilla Text", "Mozilla Text Fallback", Arial, sans-serif;
+  --space-1: clamp(20px, 4vw, 64px);
+  --space-2: clamp(72px, 11vw, 160px);
+}
+}

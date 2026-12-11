@@ -27,7 +27,7 @@ Then fill in the angle brackets and give your agent this prompt:
 Read AGENTS.md, then edit index.html. Turn this template into the site for <my architecture office: name, city and address, projects with plot width, floors, year and photos, working steps, the team with roles, hours, how a client sends an enquiry>. Replace first the office name, city, five project cards, register table and team, and set the footer wordmark's length number to the new name's character count. Motion is CSS scroll-driven animation plus the inline motion kit: keep the gate script, the section ids, the data-8b-section and data-8b-motion attributes and the form fields name, email and plot; add no library. Never invent hours, addresses, licences, reviews or contacts; ask me.
 ```
 
-Before touching the design of an architectural website template, gather what only the office knows: its name, city, address, phone, email, opening hours, every real project with plot width, floors and year, and each person's role. [An agent left alone](https://8b.com/templates/vibe-coding/) may fill gaps with plausible inventions, so whether you vibe code the architecture website template through Claude Code, Cursor or Codex, tell it to stop and ask. A project card gets its width from the inline --plot value, which is the plot width in metres. The section ids, the form fields name, email and plot, and every class AGENTS.md names should stay as they are, since the contact script reads the fields.
+Before touching the design of an architectural website template, gather what only the office knows: its name, city, address, phone, email, opening hours, every real project with plot width, floors and year, and each person's role. An agent left alone may fill gaps with plausible inventions, so whether you use this [website template for vibe coding](https://8b.com/templates/vibe-coding/) through Claude Code, Cursor or Codex, tell it to stop and ask. A project card gets its width from the inline --plot value, which is the plot width in metres. The section ids, the form fields name, email and plot, and every class AGENTS.md names should stay as they are, since the contact script reads the fields.
 
 No agent? Click **[Use this template](https://github.com/new?template_name=architecture-website-template&template_owner=8bsite)**, edit `index.html` on GitHub and turn on **Settings > Pages**.
 
@@ -72,7 +72,7 @@ No. As shipped, it validates the name, email and plot address, then thanks the v
 Not as a viewer. The floor by floor section slides slices of one building photo, and the project cards are plain blocks, so a zoomable plan or a CAD file is not included. You can add a plan as an ordinary image inside a card or link a PDF, and AGENTS.md says which classes to keep while you do.
 
 **Are there architecture portfolio website examples I can look at?**  
-The live demo is one. It shows an invented small office with five projects, an eight-row register and a five-person team in a single HTML file. Every name, address and figure in it is made up, so replace them and swap the photos before publishing. In v0, [the architecture card](https://8b.com/templates/for-v0/) starts a chat from its files.
+The live demo is one. It shows an invented small office with five projects, an eight-row register and a five-person team in a single HTML file. Every name, address and figure in it is made up, so replace them and swap the photos before publishing. In v0, the architecture card among the [templates for v0](https://8b.com/templates/for-v0/) starts a chat from its files.
 
 ## Is it the right base?
 
@@ -82,6 +82,15 @@ Among website templates for architects, this one suits a practice with about fiv
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, form, phone, email) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
 - The form sends nothing yet: connect it to Formspree or Netlify Forms, or remove it.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/architecture-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 
