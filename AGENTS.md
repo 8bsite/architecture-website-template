@@ -14,7 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
+- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference) and (scripting: enabled)` and `@supports (animation-timeline: view()) and (order: sibling-index())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - `style="--len:N"` = characters in that display line, spaces included: `Midblock` is 8.
 - The smeared slabs in the opening and contact are one street photo stretched sideways with CSS: to change it, replace the same URL in all eight opening layers and both contact slabs. The floors section uses one photo for all seven slices, the scan section one photo twice.
 - Project card widths and heights come from the inline style="--plot: N; --h: N" on each building: --plot is the plot width in metres, used as a relative width.
@@ -49,10 +49,10 @@ All demo text, never to be invented:
 
 ## Known limits
 - Without JavaScript the phone menu button cannot open the overlay, and the top links are hidden at 900 px and below; on phones the first screen still links See the buildings and Bring us a plot, and Method, Register and Studio are reachable only from the footer.
-- Without scroll-driven animation support (Firefox today) or with reduced motion on, the page shows its still layout: the first screen keeps its slabs as smeared streaks over the sky, the five buildings wrap onto rows instead of walking sideways, the method photo stays sharp with no scan, and the floor slices, portraits, colour bands and contact slabs rest in place.
+- Without scroll-driven animation support (older browsers) or with reduced motion on, the page shows its still layout: the first screen keeps its slabs as smeared streaks over the sky, the five buildings wrap onto rows instead of walking sideways, the method photo stays sharp with no scan, and the floor slices, portraits, colour bands and contact slabs rest in place.
 - The opening's six side slabs, the seven floor slices and the five portrait heights are set one by one in CSS :nth rules; an extra slab, slice or portrait needs its own rule, or it gets no position, height or motion.
 - On phones the opening's second screen (manifesto and facts) is taller than the viewport, so the climbing bands are mostly seen behind and around it, and just before the buildings walk starts the top of its frame is empty for a moment.
 - The floors photo has a white sky: when the slices slide apart, their white ends read as white blocks on the navy ground.
 
 ## Check
-375 and 1440 px, reduced motion on, a browser without scroll-driven animations (Firefox: the finished static layout), console clean; `data-8b-placeholder` and Midblock left only in class names.
+375 and 1440 px, reduced motion on, a browser older than Chrome 138, Safari 26.2 or Firefox 159 (the finished static layout), console clean; `data-8b-placeholder` and Midblock left only in class names.
